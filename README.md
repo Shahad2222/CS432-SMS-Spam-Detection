@@ -16,7 +16,7 @@ This project develops a machine learning system to automatically classify incomi
 - `README.md` – Project documentation and setup guide.
 
 ## How to Run
-1. Clone or download this repository, or open `SMS_Spam_Detection.ipynb` directly in **Google Colab** or **Jupyter Notebook**.
+1. Clone or download this repository, or open `AIProject.ipynb` directly in **Google Colab** or **Jupyter Notebook**.
 2. Ensure the required Python libraries are installed:
    ```bash
    pip install pandas numpy matplotlib seaborn scikit-learn
