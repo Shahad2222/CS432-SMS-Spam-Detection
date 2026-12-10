@@ -18,7 +18,7 @@ This project develops a machine learning system to automatically classify incomi
 - Clone or download this repository.
 - Open AIProject.ipynb using Jupyter Notebook.
 - Install the required Python libraries:
-  ```bash
+ ```bash
 pip install pandas numpy matplotlib seaborn scikit-learn
 ```
 - Ensure an active internet connection to allow the notebook to download the dataset from the UCI repository.
