@@ -11,12 +11,15 @@ This project develops a machine learning system to automatically classify incomi
 - **Columns:** `label` (`ham` / `spam`) and `message` (raw SMS text)
 
 ## Project Structure
-- `SMS_Spam_Detection.ipynb` – Main Jupyter Notebook containing data loading, exploratory data analysis (EDA), preprocessing, model training, and evaluation.
-- `SMSSpamCollection` / `sms+spam+collection.zip` – Dataset file used in the notebook.
+- AIProject.ipynb – Main Jupyter Notebook containing dataset loading, exploratory data analysis (EDA), preprocessing, model training, and evaluation.
 - `README.md` – Project documentation and setup guide.
 
 ## How to Run
-1. Clone or download this repository, or open `AIProject.ipynb` directly in **Google Colab** or **Jupyter Notebook**.
-2. Ensure the required Python libraries are installed:
-   ```bash
-   pip install pandas numpy matplotlib seaborn scikit-learn
+- Clone or download this repository.
+- Open AIProject.ipynb using Jupyter Notebook.
+- Install the required Python libraries:
+  ```bash
+pip install pandas numpy matplotlib seaborn scikit-learn
+```
+- Ensure an active internet connection to allow the notebook to download the dataset from the UCI repository.
+- Run all notebook cells sequentially.
