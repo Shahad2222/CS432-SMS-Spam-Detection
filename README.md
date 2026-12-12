@@ -12,7 +12,6 @@ This project develops a machine learning system to automatically classify incomi
 
 ## Project Structure
 - AIProject.ipynb – Main Jupyter Notebook containing dataset loading, exploratory data analysis (EDA), preprocessing, model training, and evaluation.
-- `naive_bayes_results.csv` – Multinomial Naive Bayes evaluation results (generated after running the notebook).
 - `README.md` – Project documentation and setup guide.
 
 ## How to Run
